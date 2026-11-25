@@ -1,0 +1,7 @@
+target/
+target 2/
+*.class
+.DS_Store
+.idea/
+.vscode/
+autocomplete-debug.txt
